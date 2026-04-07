@@ -1,0 +1,67 @@
+/* ============================================================
+   FRIESE — Design Tokens
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Superficie */
+  --bg-base:        #F2F0EB;   /* fondo base — blanco roto cálido */
+  --bg-surface:     #FFFFFF;   /* cards y panels */
+  --bg-subtle:      #E8E6E1;   /* hover, separadores */
+
+  /* Marca */
+  --color-primary:       #111111;   /* negro de la landing */
+  --color-primary-hover: #2A2A2A;
+
+  /* Estados */
+  --color-success:  #2D6A4F;   /* verde oscuro — conforme */
+  --color-warning:  #B45309;   /* ámbar — en tránsito */
+  --color-danger:   #B91C1C;   /* rojo — disputa */
+  --color-neutral:  #6B7280;   /* gris — info secundaria */
+  --color-info:     #1D4ED8;   /* azul — entregado */
+
+  /* Texto */
+  --text-primary:   #1A1A1A;
+  --text-secondary: #6B7280;
+  --text-tertiary:  #9CA3AF;
+  --text-inverse:   #FFFFFF;
+
+  /* Bordes */
+  --border-subtle:  #E5E3DE;
+  --border-default: #D1CFC9;
+  --border-strong:  #9CA3AF;
+
+  /* Sombras */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg:  0 8px 24px rgba(0,0,0,0.10);
+
+  /* Radios */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+  --radius-full: 9999px;
+
+  /* Tipografía */
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  /* Espaciado base */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Transiciones */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+}
